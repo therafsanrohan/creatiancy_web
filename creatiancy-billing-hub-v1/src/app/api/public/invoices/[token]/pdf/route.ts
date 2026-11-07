@@ -3,11 +3,11 @@ import { getSanitizedPublicInvoice } from '@/lib/services/public-invoice-service
 
 export async function GET(
   request: NextRequest,
-  { params }: { params: Promise<{ secureToken: string }> }
+  { params }: { params: Promise<{ token: string }> }
 ) {
   try {
-    const { secureToken } = await params;
-    let result = await getSanitizedPublicInvoice(secureToken);
+    const { token } = await params;
+    let result = await getSanitizedPublicInvoice(token);
 
     if (!result.success && result.redirectTo) {
       result = await getSanitizedPublicInvoice(result.redirectTo);

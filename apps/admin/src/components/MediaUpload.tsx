@@ -27,10 +27,10 @@ export function MediaUpload({ onUpload, folder = 'creatiancy/projects' }: MediaU
           <button
             type="button"
             onClick={() => open()}
-            className="flex flex-col items-center justify-center w-full h-32 border-2 border-dashed border-gray-300 dark:border-zinc-700 rounded-xl hover:bg-gray-50 dark:hover:bg-zinc-800/50 transition-colors"
+            className="flex flex-col items-center justify-center w-full h-32 border-2 border-dashed border-gray-300 rounded-xl hover:bg-gray-50 hover:border-[#9B1C22]/40 transition-colors bg-[#FBFDF9]"
           >
-            <ImagePlus className="w-8 h-8 text-gray-400 dark:text-zinc-500 mb-2" />
-            <span className="text-sm font-medium text-gray-600 dark:text-zinc-400">Click to upload media</span>
+            <ImagePlus className="w-8 h-8 text-gray-400 mb-2" />
+            <span className="text-sm font-medium text-gray-600">Click to upload media</span>
           </button>
         )
       }}
