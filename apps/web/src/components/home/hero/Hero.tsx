@@ -59,6 +59,19 @@ export const Hero = () => {
       {/* 3. Hero Content Container */}
       <div className="relative z-10 max-w-[1440px] mx-auto">
         
+        {/* Creative Studio Eyebrow Pill */}
+        <div className="mb-6 sm:mb-8">
+          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/[0.04] backdrop-blur-md border border-white/15 shadow-[0_0_24px_rgba(155,28,34,0.18)]">
+            <span className="relative flex h-2 w-2">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#FF4D5E] opacity-75" />
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-[#FF4D5E]" />
+            </span>
+            <span className="text-[12px] sm:text-[13px] font-medium tracking-wide text-white/90">
+              Human-Crafted Design <span className="text-[#FF4D5E] mx-1 font-semibold">+</span> AI-Accelerated Growth
+            </span>
+          </div>
+        </div>
+
         {/* Main Display Headline in Helvetica Neue */}
         <div className="max-w-5xl mb-10 sm:mb-12">
           <h1 className="text-[42px] sm:text-[64px] md:text-[80px] lg:text-[96px] font-medium tracking-[-0.035em] text-white leading-[1.0] text-balance">
